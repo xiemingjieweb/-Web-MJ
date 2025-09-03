@@ -1,0 +1,258 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>美妆世界 - 专业化妆品网站</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome 图标 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://picsum.photos/1200/600?grayscale&blur=2');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 0;
+        }
+        .product-card {
+            transition: transform 0.3s;
+            margin-bottom: 20px;
+        }
+        .product-card:hover {
+            transform: translateY(-10px);
+        }
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+        footer {
+            background-color: #f8f9fa;
+            padding: 20px 0;
+            margin-top: 50px;
+        }
+        @media (max-width: 768px) {
+            .hero-section {
+                padding: 60px 0;
+            }
+            .product-card {
+                margin-bottom: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-spa me-2"></i>美妆世界
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">首页</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">产品</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">关于我们</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">联系我们</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 英雄区域 -->
+    <section class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-4">发现你的美丽</h1>
+            <p class="lead mb-4">专业化妆品为您带来自然光彩</p>
+            <a href="#" class="btn btn-primary btn-lg px-4 me-2">浏览产品</a>
+            <a href="#" class="btn btn-outline-light btn-lg px-4">了解更多</a>
+        </div>
+    </section>
+
+    <!-- 特色产品 -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">热门产品</h2>
+            <div class="row">
+                <!-- 产品1 -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="card product-card shadow">
+                        <img src="https://picsum.photos/300/300?random=1" class="card-img-top" alt="天然植物精华面霜">
+                        <div class="card-body">
+                            <h5 class="card-title">天然植物精华面霜</h5>
+                            <p class="card-text">富含多种植物精华，深层滋养肌肤，改善干燥问题。</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-primary fw-bold">¥199</span>
+                                <a href="#" class="btn btn-sm btn-outline-primary">加入购物车</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 产品2 -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="card product-card shadow">
+                        <img src="https://picsum.photos/300/300?random=2" class="card-img-top" alt="持久不脱色口红">
+                        <div class="card-body">
+                            <h5 class="card-title">持久不脱色口红</h5>
+                            <p class="card-text">12小时持久显色，滋润不拔干，多种时尚色号可选。</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-primary fw-bold">¥159</span>
+                                <a href="#" class="btn btn-sm btn-outline-primary">加入购物车</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 产品3 -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="card product-card shadow">
+                        <img src="https://picsum.photos/300/300?random=3" class="card-img-top" alt="清爽控油洁面乳">
+                        <div class="card-body">
+                            <h5 class="card-title">清爽控油洁面乳</h5>
+                            <p class="card-text">温和清洁，有效控油，适合油性和混合性肌肤使用。</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-primary fw-bold">¥129</span>
+                                <a href="#" class="btn btn-sm btn-outline-primary">加入购物车</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我们 -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="https://picsum.photos/600/400?random=4" class="img-fluid rounded" alt="我们的化妆品实验室">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="mb-4">关于我们</h2>
+                    <p>美妆世界成立于2010年，致力于研发和生产高品质的化妆品。我们的产品采用天然成分，经过严格测试，确保安全有效。</p>
+                    <p>我们相信，真正的美丽源于健康肌肤。因此，我们的产品不仅注重外观效果，更关注肌肤的长期健康。</p>
+                    <a href="#" class="btn btn-primary mt-3">了解更多</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 客户评价 -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">客户评价</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <div class="mb-3">
+                                <i class="fas fa-quote-left fa-2x text-muted"></i>
+                            </div>
+                            <p class="card-text">"这款面霜真的改变了我的肌肤状态，现在每天都感觉肌肤水润有光泽！"</p>
+                            <div class="mt-3">
+                                <img src="https://picsum.photos/80/80?random=5" class="rounded-circle" alt="客户张女士">
+                                <h5 class="mt-2 mb-0">张女士</h5>
+                                <p class="text-muted">使用3个月</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <div class="mb-3">
+                                <i class="fas fa-quote-left fa-2x text-muted"></i>
+                            </div>
+                            <p class="card-text">"口红颜色持久又滋润，是我用过最好的口红之一，已经回购了三次！"</p>
+                            <div class="mt-3">
+                                <img src="https://picsum.photos/80/80?random=6" class="rounded-circle" alt="客户李小姐">
+                                <h5 class="mt-2 mb-0">李小姐</h5>
+                                <p class="text-muted">忠实客户</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <div class="mb-3">
+                                <i class="fas fa-quote-left fa-2x text-muted"></i>
+                            </div>
+                            <p class="card-text">"洁面乳温和不刺激，控油效果很好，特别适合我的油性肌肤。"</p>
+                            <div class="mt-3">
+                                <img src="https://picsum.photos/80/80?random=7" class="rounded-circle" alt="客户王先生">
+                                <h5 class="mt-2 mb-0">王先生</h5>
+                                <p class="text-muted">使用1年</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h2 class="mb-4">联系我们</h2>
+                    <p><i class="fas fa-map-marker-alt me-2"></i> 北京市朝阳区美妆大道88号</p>
+                    <p><i class="fas fa-phone me-2"></i> 400-123-4567</p>
+                    <p><i class="fas fa-envelope me-2"></i> info@meizhuang.com</p>
+                    <div class="mt-4">
+                        <a href="#" class="text-white me-3"><i class="fab fa-weixin fa-2x"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-weibo fa-2x"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-douyin fa-2x"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-xiaohongshu fa-2x"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <form>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="您的姓名">
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="您的邮箱">
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="3" placeholder="您的留言"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-light">发送消息</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="text-center">
+        <div class="container">
+            <p class="mb-2">© 2025 美妆世界 版权所有</p>
+            <p class="mb-0">
+                <a href="#" class="text-decoration-none me-3">隐私政策</a>
+                <a href="#" class="text-decoration-none me-3">服务条款</a>
+                <a href="#" class="text-decoration-none">常见问题</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
